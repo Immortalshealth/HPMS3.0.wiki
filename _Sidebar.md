@@ -14,8 +14,13 @@
 - 视图
   - 报表模块需要HIS提供视图
     - [住院患者信息(以出院为标准)](https://github.com/Immortalshealth/HPMS3.0/wiki/%E4%BD%8F%E9%99%A2%E6%82%A3%E8%80%85%E4%BF%A1%E6%81%AF(%E4%BB%A5%E5%87%BA%E9%99%A2%E4%B8%BA%E6%A0%87%E5%87%86))
-    - []()
-    - []()
-    - []()
-    - []()
-- 链接
+    - [药嘱明细](https://github.com/Immortalshealth/HPMS3.0/wiki/%E8%8D%AF%E5%98%B1%E6%98%8E%E7%BB%86)
+    - [诊断医嘱](https://github.com/Immortalshealth/HPMS3.0/wiki/%E8%AF%8A%E6%96%AD%E5%8C%BB%E5%98%B1)
+    - [手术医嘱](https://github.com/Immortalshealth/HPMS3.0/wiki/%E6%89%8B%E6%9C%AF%E5%8C%BB%E5%98%B1)
+    - [检验医嘱](https://github.com/Immortalshealth/HPMS3.0/wiki/%E6%A3%80%E9%AA%8C%E5%8C%BB%E5%98%B1/_edit)
+    - [门诊处方视图](https://github.com/Immortalshealth/HPMS3.0/wiki/%E9%97%A8%E8%AF%8A%E5%A4%84%E6%96%B9%E8%A7%86%E5%9B%BE)
+    - [门诊处方明细视图](https://github.com/Immortalshealth/HPMS3.0/wiki/%E9%97%A8%E8%AF%8A%E5%A4%84%E6%96%B9%E6%98%8E%E7%BB%86%E8%A7%86%E5%9B%BE)
+    - [住院收费明细表(涉及阳光用药)](https://github.com/Immortalshealth/HPMS3.0/wiki/%E4%BD%8F%E9%99%A2%E6%94%B6%E8%B4%B9%E6%98%8E%E7%BB%86%E8%A1%A8(%E6%B6%89%E5%8F%8A%E9%98%B3%E5%85%89%E7%94%A8%E8%8D%AF))
+    - [门诊收费明细表(涉及阳光用药)](https://github.com/Immortalshealth/HPMS3.0/wiki/%E9%97%A8%E8%AF%8A%E6%94%B6%E8%B4%B9%E6%98%8E%E7%BB%86%E8%A1%A8(%E6%B6%89%E5%8F%8A%E9%98%B3%E5%85%89%E7%94%A8%E8%8D%AF))
+    - [即时库存视图](https://github.com/Immortalshealth/HPMS3.0/wiki/%E5%8D%B3%E6%97%B6%E5%BA%93%E5%AD%98%E8%A7%86%E5%9B%BE)
+    - [药品目录信息](https://github.com/Immortalshealth/HPMS3.0/wiki/%E8%8D%AF%E5%93%81%E7%9B%AE%E5%BD%95%E4%BF%A1%E6%81%AF)
