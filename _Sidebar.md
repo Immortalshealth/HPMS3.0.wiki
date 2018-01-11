@@ -1,3 +1,5 @@
+- 药事HTTP接口文档
+  - [药事HTTP接口文档](https://github.com/Immortalshealth/HPMS3.0/wiki/%E8%8D%AF%E4%BA%8BHTTP%E6%8E%A5%E5%8F%A3%E6%96%87%E6%A1%A3)
 - 药事DLL接口文档
 
   - [药品说明书调用](https://github.com/Immortalshealth/HPMS3.0/wiki/%E8%8D%AF%E5%93%81%E8%AF%B4%E6%98%8E%E4%B9%A6%E8%B0%83%E7%94%A8)
