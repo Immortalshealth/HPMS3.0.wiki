@@ -1,6 +1,20 @@
 - 药事DLL接口文档
 
-  - [药品说明书调用](https://github.com/Immortalshealth/HPMS3.0/wiki/DLL%E6%8E%A5%E5%8F%A3%E6%96%87%E6%A1%A3)
+  - [药品说明书调用](https://github.com/Immortalshealth/HPMS3.0/wiki/%E8%8D%AF%E5%93%81%E8%AF%B4%E6%98%8E%E4%B9%A6%E8%B0%83%E7%94%A8)
+  - [处方&医嘱开处及药房审核](https://github.com/Immortalshealth/HPMS3.0/wiki/%E5%A4%84%E6%96%B9&%E5%8C%BB%E5%98%B1%E5%BC%80%E5%A4%84%E5%8F%8A%E8%8D%AF%E6%88%BF%E5%AE%A1%E6%A0%B8)
+  - [中心药房&静配中心警示信息调用](https://github.com/Immortalshealth/HPMS3.0/wiki/%E4%B8%AD%E5%BF%83%E8%8D%AF%E6%88%BF&%E9%9D%99%E9%85%8D%E4%B8%AD%E5%BF%83%E8%AD%A6%E7%A4%BA%E4%BF%A1%E6%81%AF%E8%B0%83%E7%94%A8)
+
+- DLL接口参数定义
+  - [xml定义__处方和医嘱的开具,审核及发药](https://github.com/Immortalshealth/HPMS3.0/wiki/xml%E5%AE%9A%E4%B9%89__%E5%A4%84%E6%96%B9%E5%92%8C%E5%8C%BB%E5%98%B1%E7%9A%84%E5%BC%80%E5%85%B7,%E5%AE%A1%E6%A0%B8%E5%8F%8A%E5%8F%91%E8%8D%AF)
+  - [xml实例__处方&医嘱数据组织输入](https://github.com/Immortalshealth/HPMS3.0/wiki/xml%E5%AE%9E%E4%BE%8B__%E5%A4%84%E6%96%B9&%E5%8C%BB%E5%98%B1%E6%95%B0%E6%8D%AE%E7%BB%84%E7%BB%87%E8%BE%93%E5%85%A5)
+  - [删除处方接口XML例子](https://github.com/Immortalshealth/HPMS3.0/wiki/%E5%88%A0%E9%99%A4%E5%A4%84%E6%96%B9%E6%8E%A5%E5%8F%A3XML%E4%BE%8B%E5%AD%90)
+  - [输入标签说明及注意事项](https://github.com/Immortalshealth/HPMS3.0/wiki/%E8%BE%93%E5%85%A5%E6%A0%87%E7%AD%BE%E8%AF%B4%E6%98%8E%E5%8F%8A%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A1%B9)
+  - []()
+  - []()
+  - []()
+  - []()
+  - []()
+  - []()
 
 - 图片
 
