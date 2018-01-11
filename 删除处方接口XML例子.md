@@ -1,0 +1,53 @@
+> 和输入实例一致,在传入的XML里没有明细记录的处方里,即有处方头没有处方明细, <prescriptions></prescriptions> 没有数据,且对应的 < presNo > 处方号的处方将被删除
+
+```xml
+<root>
+	<patient>
+		<departID>306543</departID>
+		<department>消化科</department>
+		<bedNo>+5</bedNo>
+		<presType>普通处方</presType>
+		<presSource>门诊</presSource>
+		<presDatetime>2010-05-12 14:00:00</presDatetime>
+		<payType>省级医保</payType>
+		<patientNo>2034034</patientNo>
+		<presNo>2349385</presNo>
+		<name>王阿毛</name>
+		<diagnose>萎缩性胃炎</diagnose>
+		<address>朝晖四区8-2-303</address>
+		<IDCard>330104197710121234</IDCard>
+		<phoneNo>057188328824</phoneNo>
+		<age>20岁</age>
+		<sex>M</sex>
+		<height>170cm</height>
+		<weight>60Kg</weight>
+		<birthWeight>3000g</birthWeight>
+		<ccr>0.0</ccr>
+		<allergyList>头孢呋辛</allergyList>
+		<pregnancy>false</pregnancy>
+		<timeOfPreg>0</timeOfPreg>
+		<breastFeeding>false</breastFeeding>
+		<dialysis>false</dialysis>
+		<proxName>张三</proxName>
+		<proxIDCard>330205196608031025</proxIDCard>
+		<docID>8076</DocID>
+		<docName>钱多</docName>
+		<docTitle>医生职称</docTitle>
+<pharmChkId>10001</pharmChkId>
+<pharmDelvId>10001</pharmDelvId >
+<pharmChkName>王药师</pharmChkName>
+<pharmDelvName>王药师</pharmDelvName>
+		<totalAmount>36.50</totalAmount>
+<incisionType>I</incisionType>
+<scr>20</scr>
+<alt>20</alt>
+<ast>20</ast>
+<bsa>bsa</bsa>
+<drugSensivity>true</drugSensivity>
+	</patient>
+	<prescriptions>
+		<prescription>
+</prescription>
+	</prescriptions>
+</root>
+```
