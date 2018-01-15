@@ -10,6 +10,7 @@
   - [药品说明书调用](https://github.com/Immortalshealth/HPMS3.0/wiki/%E8%8D%AF%E5%93%81%E8%AF%B4%E6%98%8E%E4%B9%A6%E8%B0%83%E7%94%A8)
   - [处方&医嘱开处及药房审核](https://github.com/Immortalshealth/HPMS3.0/wiki/%E5%A4%84%E6%96%B9&%E5%8C%BB%E5%98%B1%E5%BC%80%E5%A4%84%E5%8F%8A%E8%8D%AF%E6%88%BF%E5%AE%A1%E6%A0%B8)
   - [中心药房&静配中心警示信息调用](https://github.com/Immortalshealth/HPMS3.0/wiki/%E4%B8%AD%E5%BF%83%E8%8D%AF%E6%88%BF&%E9%9D%99%E9%85%8D%E4%B8%AD%E5%BF%83%E8%AD%A6%E7%A4%BA%E4%BF%A1%E6%81%AF%E8%B0%83%E7%94%A8)
+  - [事前处方ID回调接口](https://github.com/Immortalshealth/HPMS3.0/wiki/%E4%BA%8B%E5%89%8D%E5%A4%84%E6%96%B9ID%E5%9B%9E%E8%B0%83%E6%8E%A5%E5%8F%A3)
 
 
 
@@ -28,3 +29,5 @@
     - [药品目录信息](https://github.com/Immortalshealth/HPMS3.0/wiki/%E8%8D%AF%E5%93%81%E7%9B%AE%E5%BD%95%E4%BF%A1%E6%81%AF)
     - [挂号视图](https://github.com/Immortalshealth/HPMS3.0/wiki/%E6%8C%82%E5%8F%B7%E8%A7%86%E5%9B%BE)
     - [全院处方表](https://github.com/Immortalshealth/HPMS3.0/wiki/%E5%85%A8%E9%99%A2%E5%A4%84%E6%96%B9%E8%A1%A8)
+    - [全院处方药嘱表](https://github.com/Immortalshealth/HPMS3.0/wiki/%E5%85%A8%E9%99%A2%E5%A4%84%E6%96%B9%E8%8D%AF%E5%98%B1%E8%A1%A8)
+    - [医院费用统计表](https://github.com/Immortalshealth/HPMS3.0/wiki/%E5%8C%BB%E9%99%A2%E8%B4%B9%E7%94%A8%E7%BB%9F%E8%AE%A1%E8%A1%A8)
