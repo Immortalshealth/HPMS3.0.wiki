@@ -27,3 +27,4 @@
     - [即时库存视图](https://github.com/Immortalshealth/HPMS3.0/wiki/%E5%8D%B3%E6%97%B6%E5%BA%93%E5%AD%98%E8%A7%86%E5%9B%BE)
     - [药品目录信息](https://github.com/Immortalshealth/HPMS3.0/wiki/%E8%8D%AF%E5%93%81%E7%9B%AE%E5%BD%95%E4%BF%A1%E6%81%AF)
     - [挂号视图](https://github.com/Immortalshealth/HPMS3.0/wiki/%E6%8C%82%E5%8F%B7%E8%A7%86%E5%9B%BE)
+    - [全院处方表](https://github.com/Immortalshealth/HPMS3.0/wiki/%E5%85%A8%E9%99%A2%E5%A4%84%E6%96%B9%E8%A1%A8)
