@@ -31,7 +31,7 @@
 		<dialysis>是否透析(true|false)</dialysis>
 		<proxName>代办人姓名</proxName>
 		<proxIDCard>代办人身份证号码</proxIDCard>
-		<docID>医生工号(门急诊时传入, 住院医嘱时可不传)</DocID>
+		<docID>医生工号(门急诊时传入, 住院医嘱时可不传)</docID>
 				<!—- 注意:住院医嘱时,此处医生信信为主治/管床的医生信息 --!>
 		<docName>医生姓名(门急诊时传入,住院医嘱时可不传)</docName>
 				<!—- 注意:住院医嘱时,此处医生信信为当前开/医嘱的医生信息 --!>
