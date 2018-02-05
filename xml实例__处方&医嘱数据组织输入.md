@@ -30,7 +30,7 @@
 		<dialysis>false</dialysis>
 		<proxName>张三</proxName>
 		<proxIDCard>330205196608031025</proxIDCard>
-		<docID>8076</DocID>
+		<docID>8076</docID>
 		<docName>钱多</docName>
 		<docTitle>医生职称</docTitle>
 <pharmChkId>10001</pharmChkId>
