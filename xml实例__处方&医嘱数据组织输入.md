@@ -87,7 +87,6 @@
 			<nurseName>王护士</nurseName>
 			<startTime>2012-10-01 09:09:01</startTime>
 			<endTime>2012-10-10 09:09:01</endTime>
-<detailID>医嘱ID<detailID>
 <comment>药嘱说明</comment>
 <continueDays>3(用药天数)</continueDays>
 <!--hosUsedQuantity>及时药品全院使用量<!--/hosUsedQuantity>
