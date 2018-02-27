@@ -58,7 +58,7 @@
 <operations>
 	<prescriptions>
 		<prescription>
-<detailID>医嘱ID</detailID>
+<id>唯一标识</id>
 			<drug>1033</drug>
 			<drugName>铝碳酸镁</drugName>
 			<regName>达喜</regName>
