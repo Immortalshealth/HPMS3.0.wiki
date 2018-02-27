@@ -3,7 +3,6 @@
 <type>prescription</type>  	<!-- type缺省这一行标签可以不写，缺省为处方传输--!>
 <pharPres>1</pharPres>  	<!--药房或静配中心专用标签，1表示只显示警示框中关闭按钮，并不增加显示‘继续保存’和‘返回修改’,此标签没有0值,如果不是药房,则不加此标签,门诊和住院医生工作站些标签可以不加--!>
 	<patient>
-<detailID>医嘱ID</detailID> 
 		<departID>科室ID(门急诊时传入, 住院医嘱时可不传)</departID>
 		<department>科室(门急诊时传入, 住院医嘱时可不传)</department>
 		<bedNo>住院床号(住院医嘱时传入,门急诊时可不传)</bedNo>
